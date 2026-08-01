@@ -1,0 +1,33 @@
+# Design process and local planning
+.superpowers/
+docs/superpowers/
+
+# Private materials and local state
+private/
+assets/private/
+*.local.*
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Large media and editing files
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.flac
+*.srt
+*.ass
+*.toe
+*.tox
+
+# Tool and model caches
+video-editing-toolchain/
+models/
+temp/
+__pycache__/
+.pytest_cache/
+node_modules/
+
